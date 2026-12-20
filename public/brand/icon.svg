@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-label="Lobby King">
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241a66"/><stop offset="1" stop-color="#0a0c18"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="crown" gradientUnits="userSpaceOnUse" x1="0" y1="34.3" x2="0" y2="71.3"><stop offset="0" stop-color="#e2dcff"/><stop offset="1" stop-color="#7c5cff"/></linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d4df2"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="jewel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ff3ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1.5" y="1.5" width="117" height="117" rx="28" fill="url(#badge)" stroke="url(#edge)" stroke-width="3"/>
+  <g filter="url(#glow)">
+    <rect x="23.35" y="34.75" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="57.55" y="34.75" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="91.75" y="34.75" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="23.35" y="40.45" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="57.55" y="40.45" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="91.75" y="40.45" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="23.35" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="29.05" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="51.85" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="57.55" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="63.25" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="86.05" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="91.75" y="46.15" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="23.35" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="29.05" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="34.75" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="46.15" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="51.85" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="57.55" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="63.25" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="68.95" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="80.35" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="86.05" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="91.75" y="51.85" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="23.35" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="29.05" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="34.75" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="40.45" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="46.15" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="51.85" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="57.55" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="63.25" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="68.95" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="74.65" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="80.35" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="86.05" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="91.75" y="57.55" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="23.35" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="29.05" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="34.75" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="40.45" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#jewel)"/>
+    <rect x="46.15" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="51.85" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="57.55" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#jewel)"/>
+    <rect x="63.25" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="68.95" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="74.65" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#jewel)"/>
+    <rect x="80.35" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="86.05" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="91.75" y="63.25" width="4.90" height="4.90" rx=".9" fill="url(#crown)"/>
+    <rect x="23.35" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="29.05" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="34.75" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="40.45" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="46.15" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="51.85" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="57.55" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="63.25" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="68.95" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="74.65" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="80.35" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="86.05" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="91.75" y="74.65" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="23.35" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="29.05" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="34.75" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="40.45" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="46.15" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="51.85" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="57.55" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="63.25" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="68.95" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="74.65" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="80.35" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="86.05" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+    <rect x="91.75" y="80.35" width="4.90" height="4.90" rx=".9" fill="url(#base)"/>
+  </g>
+</svg>
